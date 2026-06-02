@@ -1,0 +1,1 @@
+This game is a small project i did while i am taking "Complete C# Unity 2D Game Development (Updated To Unity 6)" course on udemy, simply enough the game is about sliding through snow to reach the end of the level and score the highest score without flipping your head and crash into the ground.
